@@ -1,0 +1,5 @@
+{
+  "name": "Pro Watermark Studio",
+  "description": "A professional-grade, browser-based watermark tool for batch processing images with custom graphics, tiling patterns, and PDF/ZIP export capabilities.",
+  "requestFramePermissions": []
+}
